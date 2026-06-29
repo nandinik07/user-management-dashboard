@@ -1,0 +1,18 @@
+.toast {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  padding: 1rem 2rem;
+  border-radius: var(--radius);
+  background: var(--gray-800);
+  color: white;
+  box-shadow: var(--shadow);
+  animation: slideUp 0.3s ease;
+  z-index: 1000;
+}
+.toast.success { background: var(--success); }
+.toast.error { background: var(--danger); }
+@keyframes slideUp {
+  from { transform: translateY(100%); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}

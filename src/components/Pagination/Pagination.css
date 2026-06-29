@@ -1,0 +1,76 @@
+.pagination {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 0 1rem;
+  margin-top: 1rem;
+  border-top: 1px solid var(--gray-200);
+  font-size: 0.9rem;
+  color: var(--gray-600);
+}
+
+.page-size {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.page-size select {
+  padding: 0.4rem 0.5rem;
+  border: 1px solid var(--gray-300);
+  border-radius: 4px;
+  background-color: white;
+  color: var(--gray-800);
+  font-family: inherit;
+  font-size: 0.9rem;
+  cursor: pointer;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.page-size select:focus {
+  border-color: var(--primary);
+}
+
+.page-controls {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.page-controls span {
+  font-weight: 500;
+  color: var(--gray-800);
+}
+
+.page-controls button {
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--gray-300);
+  background-color: white;
+  border-radius: 4px;
+  color: var(--gray-800);
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-family: inherit;
+}
+
+.page-controls button:hover:not(:disabled) {
+  background-color: var(--gray-100);
+  border-color: var(--gray-400);
+}
+
+.page-controls button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  background-color: var(--gray-50);
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 600px) {
+  .pagination {
+    flex-direction: column;
+    gap: 1.25rem;
+    align-items: center;
+  }
+}
